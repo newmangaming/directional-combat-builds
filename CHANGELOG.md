@@ -1,5 +1,8 @@
 # Directional Combat - Changelog
 
+## v0.2.9
+- **Team Fight Leaderboard Bot & Player-vs-Bot Tracking:** Fixed Best-of-3 Team Fight scoreboard so Player->Bot, Bot->Player, and Bot->Bot damage, kills, and deaths all record accurately for both players and Team Bots on [Tab] and post-match screens.
+- **Last-Alive Bot Kill Round-End Fix:** Fixed an issue where being killed by a Team Bot as the last person alive on your team left the round stuck in InProgress (blocking respawn); added immediate ServerNotifyPlayerDied hooks on bot-to-player kills plus a 0.35s round-completion watchdog so rounds can never hang.
 ## v0.2.8
 - **Deferred Hit Confirmation (<=50ms Defender-RTT Grace Buffer):** Unblocked hits against networked human defenders (>=28ms RTT) are held briefly on the server for min(halfRTT, 50ms); if the defender's in-flight Block, Perfect Block, Chamber, or Dodge escape arrives in time, the server retroactively upgrades the verdict ([GRACE SAVE]) so 80-100ms players never get hit through a block they saw land.
 - **100ms Deterministic Action Input Buffer & Block-Raise Latency Credit:** Buffers Attack, Block, Kick, and Dodge inputs across recovery/hitstun/jitter so actions execute cleanly on the exact first legal tick, paired with up to 55ms block-raise latency grace.
