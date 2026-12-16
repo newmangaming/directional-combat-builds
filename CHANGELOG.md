@@ -1,5 +1,11 @@
 # Directional Combat - Changelog
 
+## v0.2.8
+- **Deferred Hit Confirmation (<=50ms Defender-RTT Grace Buffer):** Unblocked hits against networked human defenders (>=28ms RTT) are held briefly on the server for min(halfRTT, 50ms); if the defender's in-flight Block, Perfect Block, Chamber, or Dodge escape arrives in time, the server retroactively upgrades the verdict ([GRACE SAVE]) so 80-100ms players never get hit through a block they saw land.
+- **100ms Deterministic Action Input Buffer & Block-Raise Latency Credit:** Buffers Attack, Block, Kick, and Dodge inputs across recovery/hitstun/jitter so actions execute cleanly on the exact first legal tick, paired with up to 55ms block-raise latency grace.
+- **Competitive Fair-Play Parity Floor (0ms / 33ms / 50ms):** Server-synced equalized input & remote visual lead horizon (default 33ms, switchable live in [O] Admin Tools -> Game Mode & Broadcast -> PING PARITY) so 10ms and 100ms players see identical unclipped windup and feint startup frames.
+- **Dev Latency & Jitter Simulator:** Built-in FishNet Transport latency harness in [O] Admin Tools (OFF / 50ms RTT / 80ms RTT / 100ms RTT) + live [F3] Ping Parity telemetry readout.
+- **Server Ping-Fairness Telemetry & Glicko-2 1v1 Rating:** Tracks defense rates, deferred saves, K/D, and win rates across 0-35ms / 36-70ms / 71-110ms RTT bands (ping_fairness_report.json) and upgrades persistent server stats to full Glicko-2 skill ratings (rating, RD, volatility, avgPingMs).
 ## v0.2.6
 - **2H Katana & Greatsword Swing & Thrust Rework:** Rebuilt horizontal Left/Right swings into clean shallow-diagonal wide arcs with mirrored palm grip roll (eliminating 180-degree wrist stutter), raised/tucked elbow clearance, and a direct straight-line thrust with dedicated ElevenLabs audio.
 - **1H Arming Sword Stance, Angled Block & Calm Off-Hand:** Relaxed hanging neutral ready pose, angled blade-edge blocking across all 4 directions, and subtle off-hand block motion.
