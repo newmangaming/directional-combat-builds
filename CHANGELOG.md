@@ -1,5 +1,20 @@
 # Directional Combat - Changelog
 
+## v0.2.6
+- **2H Katana & Greatsword Swing & Thrust Rework:** Rebuilt horizontal Left/Right swings into clean shallow-diagonal wide arcs with mirrored palm grip roll (eliminating 180-degree wrist stutter), raised/tucked elbow clearance, and a direct straight-line thrust with dedicated ElevenLabs audio.
+- **1H Arming Sword Stance, Angled Block & Calm Off-Hand:** Relaxed hanging neutral ready pose, angled blade-edge blocking across all 4 directions, and subtle off-hand block motion.
+- **4-Way Blocking & Smooth Weight-Scaled Guard Transitions:** Switched back to 4-way blocking (with developer toggle preserving Center Block) plus smooth mass-scaled block raise, switch, and lower animations requiring end-range guard to successfully block.
+- **Separate Horizontal & Vertical Blocking Controls:** Split Blocking Deadzone and Blocking Sensitivity into independent Horizontal and Vertical sliders under Settings -> Combat & Controls.
+- **Medieval UI Overhaul & HUD Cleanup:** Blender-forged iron/gold 9-slice UI panels + ElevenLabs UI sounds, centered main menu buttons without side subtitles, decluttered server browser & blank Direct Connect fields (no pre-filled 127.0.0.1/7770), removed bottom-left keybinds & stamina notch line, and clean weapon names without 1H/2H prefixes.
+- **Camera Defaults:** Players now spawn in 3P by default ([V] switches to 1P) with default 3P zoom of 4.0m and default 1P FOV of 105 deg.
+- **Death Sound Cooldown:** Added a 3-second global cooldown on death vocals, bypassed automatically for the final death on a team.
+- **Hero Knight Visuals:** Updated Hero Knight model and materials.
+
+## v0.2.5
+- **Zero-Stutter Online Weapon Swaps:** Synced WeaponSwapCooldownTimer in Reconcile, deferred visual weapon mesh switching until post-replay completion, pre-warmed all 4 weapon instances on spawn, and smoothly blended left-hand off-hand grip transitions.
+
+## v0.2.4
+- **Combat & Dedicated Server Tuning:** Added 2.0s post-stun/stagger immunity window, synced active Initiative windup reduction in Reconcile, visual-only micro-hitstop gated to active strike arc, smooth knockback absorption, and 120 FPS headless Dedicated Server with 60 Hz tick-aligned bots.
 ## v0.2.2
 - **New 1.0s Right-Leg Kick Mechanic (Blender + ElevenLabs):** Authored a custom 1.00-second right-leg front push kick animation and 6 ElevenLabs audio clips (3 kick exertion grunts + 3 heavy guard-break impacts), wired across Offline Practice, Multiplayer PvP, and Co-op Horde. Kicker movement speed is slowed to `50%` during the kick animation, connects anywhere across the enemy model capsule, and **only triggers when hitting an opponent holding a block**. Successful guard-break kicks stagger the victim for **`1.20s` (no swinging)**, **`0.50s` (no blocking)**, and **`50%` movement speed for the full `1.20s` stagger**, while cancelling kick recovery and granting the kicker an immediate **`100%` full-charged punish swing**.
 - **Dedicated Server Admin Control Panel (`[O]`) & Streamlined Main Menu:** Consolidated Team Fight, Co-op Horde, Respawn, server broadcasts, and game mode controls into a dedicated Admin-Only menu on `[O]` (with automatic local admin access on hosted servers and Offline Practice), slimmed the Main Menu down to essential connection/settings/quit actions, added **Offline Practice Horde Mode**, and added a top-right menu keybinds HUD card.
