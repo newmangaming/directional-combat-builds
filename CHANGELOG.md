@@ -2,6 +2,12 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.2
+- **Flourish-to-Duel (1v1 Consent System):** Open Waiting Room now uses consensual 1v1 duels — hover another player and **Flourish** to send a duel request, flourish back to **accept** (resetting both fighters to 100% HP & Stamina with full protection from outside interference), or press `[C]` / **Jeer** to decline. Completed duels feed directly into Glicko-2 1v1 ratings, with a 3-second anti-spam cooldown on duel requests and emotes.
+- **Eliminated Teammate Follow-Cam:** Dead teammates in Team Fight and Co-op Horde can press `[F]` to toggle between watching/jeering from the Spectator Stands and a close over-the-shoulder Follow-Cam on surviving teammates (`[LMB]`/`[RMB]` or `[Q]`/`[E]` to switch teammates).
+- **Combat & Weapon Tuning:** Capped forward movement speed damage bonus at `1.25x` (down from `1.85x`), tuned Kick duration (`0.83s`) with a shared Kick/Jab cooldown (`2.5s`, reduced to `1.0s` on hit) and removed guard-break kick knockback so victims stay in punish range.
+- **Stance, Katana Carry & Arming Sword Grip Polish:** Widened the standing idle leg stance for grounded balance, anchored the Odachi Katana snugly onto the right shoulder across idle/walk/sprint, and locked 1H Arming Sword Right swings to palm-up and Left swings to palm-down throughout the entire swing arc.
+
 ## v0.3.1
 - **Kick & Punch Online Fix:** Eliminated online animation hitches, sped up Kick and Jab, added Jab input buffering and windup cancel, and improved online hit consistency.
 - **Footsteps & Audio:** Matched online footstep cadence to actual strides, lowered footstep volume, matched Bardiche stab audio to its heavy swing swoosh, and added dedicated Combat, Voicelines, and Music audio sliders.
