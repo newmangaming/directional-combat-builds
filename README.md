@@ -1,4 +1,8 @@
-# Pride & Glory
+<p align="center">
+  <img src="assets/icon.png" alt="Pride &amp; Glory" width="128" />
+</p>
+
+<h1 align="center">Pride &amp; Glory</h1>
 
 **Pride & Glory** is a multiplayer medieval directional melee combat game built around deliberate swordplay, spacing, timing, and mind games — playable online (up to 24 players or bots per server), self-hosted with friends, or solo in Offline Practice.
 
@@ -10,7 +14,7 @@
 
 ## Gameplay Demo
 
-[![Pride & Glory Gameplay Demo](https://img.youtube.com/vi/rjgqWTYiWBE/maxresdefault.jpg)](https://www.youtube.com/watch?v=rjgqWTYiWBE)
+[![Pride & Glory Gameplay Demo](assets/demo_preview.jpg)](https://www.youtube.com/watch?v=rjgqWTYiWBE)
 
 *[Watch the Pride & Glory gameplay demo on YouTube](https://www.youtube.com/watch?v=rjgqWTYiWBE)*
 
