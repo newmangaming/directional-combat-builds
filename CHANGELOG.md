@@ -2,6 +2,16 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.9
+- **Self-Service Team Fight & Co-op Horde Queues (`[T]`):** Players can now queue directly into **Team Fight** or **Co-op Horde** from `[T]` without needing an Admin online, with automatic match countdowns and clean return to the Open Duel Arena after each match.
+- **Swing Charge, Damage & Defense Tuning:** Set minimum swing charge to `40%` (`60%` base damage ramping up to `120%` at `100%` full charge), stagger & Perfect Block / Chamber fast-charge window to `70%`, and multi-target cleave to `90%` across all weapons, with matching HUD charge-bar notches and a streamlined `[K]` Combat Guide.
+- **RMB Feint Option & Block Transitions:** Added an optional **RMB Feint** toggle in **Settings -> COMBAT** and tuned block transition speeds across all weapons for deliberate defensive reads.
+- **Distinct Player vs. Enemy Combat Callouts & Jump Polish:** Added distinct player vs. enemy block/parry/chamber callouts with smoother fade-outs, added a `0.90s` jump cooldown to prevent jump-spam vertical snapping, and upgraded `PAGLauncher.exe` with 1-click log zipping (`EXPORT LOGS`).
+
+## v0.3.8
+- **Pride & Glory Windows App Icon:** Added custom obsidian-and-gold medieval shield emblem for the Windows taskbar, title bar, and Alt-Tab.
+- **Combat HUD & Team Fight Polish:** Cleaner hit callout and initiative badge fade timings plus composite K/D + damage auto-balance refinements.
+
 ## v0.3.7
 - **+15% Swing Charge Speed:** Increased flat all-around swing charge speed by `15%` across all weapons from initial windup through stagger (`80%`) and full power (`100%`), including Perfect Block and Chamber fast-charge follow-ups.
 - **24-Player & 24-Bot Server Capacity:** Expanded server capacity to `24` players or bots across Dedicated Server, Host Game Setup, Team Fights (any split up to `24` combatants such as `12v12` or `3 Players vs 21 Bots`), Co-op Horde Wave 1 starting enemies, scrollable scoreboards, spawn corner grids, and Spectator Balcony slots.
