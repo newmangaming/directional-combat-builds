@@ -2,6 +2,15 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.5
+- **Perfect Block, Chamber & Feint Rebalance:** Perfect Block and Chamber now fast-charge swings quickly to `80%` stagger range while the final `20%` (`80% -> 100%`) charges at normal speed. Perfect Block grants `1.5s` Super Armor (`80%` damage reduction + stun immunity) and Chamber grants `1.0s` full damage & stun immunity — both persist cleanly through feints within their total duration. Slowed feint transitions by ~18% across all weapons, prevented mid-arc re-feint spam, and eliminated online feint direction snaps.
+- **Kick, Jab & Jump Polish:** Set Kick duration to `1.20s` for clearer counterplay, planted Jab movement (`65%` speed) with centered hip posture so punches never visually lunge or rubber-band online, fixed Katana left-hand wrist orientation during jumps, and damped jump/land head bobble.
+- **New `[K]` Combat Guide & Tutorial Updates:** Added a tabular **Combat Mechanics & Tip Table** (`[K]`, listed in top-right menu options for all players with live custom keybinds) and updated Guided Tutorial tips for Perfect Block, Chamber, and Kick.
+- **Follow-Cam, Duel & Performance Upgrades:** Fixed Online Team Fight & Horde Follow-Cam teammate matching, blocked 1v1 Duel hover requests through walls/closed gates, enabled crowd frustum culling & offscreen cape throttling, and added a 1-click **Export Bug Logs (.zip)** button under `[P]` Settings.
+
+## v0.3.4
+- **Combat, Respawn & Camera Fixes:** Fixed multi-target cleave, tuned kick guard-break (1.0s no-swing/no-block, 75% move slow for 1.2s, zero knockback), added emote keybinds & crouch cooldown, added a 5s respawn timer with floor corpse when moving to spectator stands, and fixed 3rd-person camera character collision.
+
 ## v0.3.3
 - **Flourish-to-Duel (1v1 Consent System):** Open Waiting Room now uses consensual 1v1 duels — hover another player and **Flourish** to send a duel request, flourish back to **accept** (resetting both fighters to 100% HP & Stamina with full protection from outside interference), or press `[C]` / **Jeer** to decline. Completed duels feed directly into Glicko-2 1v1 ratings, with a 3-second anti-spam cooldown on duel requests and emotes.
 - **Eliminated Teammate Follow-Cam:** Dead teammates in Team Fight and Co-op Horde can press `[F]` to toggle between watching/jeering from the Spectator Stands and a close over-the-shoulder Follow-Cam on surviving teammates (`[LMB]`/`[RMB]` or `[Q]`/`[E]` to switch teammates).
