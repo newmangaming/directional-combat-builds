@@ -2,6 +2,11 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.7
+- **+15% Swing Charge Speed:** Increased flat all-around swing charge speed by `15%` across all weapons from initial windup through stagger (`80%`) and full power (`100%`), including Perfect Block and Chamber fast-charge follow-ups.
+- **24-Player & 24-Bot Server Capacity:** Expanded server capacity to `24` players or bots across Dedicated Server, Host Game Setup, Team Fights (any split up to `24` combatants such as `12v12` or `3 Players vs 21 Bots`), Co-op Horde Wave 1 starting enemies, scrollable scoreboards, spawn corner grids, and Spectator Balcony slots.
+- **Launcher Metadata & Staging Hardening:** Embedded full Windows PE version metadata and an `asInvoker` application manifest into `PAGLauncher.exe` with local folder update staging to reduce antivirus heuristic false positives.
+
 ## v0.3.6
 - **Responsive Feinting & Feint-Chain Gate:** Restored snappy, immediate feints out of swing windup with short input buffering and a `0.28s` cooldown between chained feints to prevent spam while keeping mix-ups crisp.
 - **Team Fight Spectator & Spawn Room Fix:** Fixed an issue where defeated Team Fight players who moved to the Spectator Stands (`[T]`) could get stuck above the spawn room on the next round or rematch; eliminated teammates now return cleanly to their corner cages with full vitals and loadout on round staging, rematches, and match end.
