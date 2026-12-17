@@ -22,7 +22,7 @@
 
 ## Game Modes
 
-- **Open Waiting Room & Flourish-to-Duel (1v1 Ranked):** Look at another fighter and **Flourish** to send an official 1v1 duel challenge (Flourish back to accept, or press `[C]` / **Jeer** to decline). Accepted duels reset both fighters to 100% HP & Stamina, grant protection from outside interference, and update your **Glicko-2 1v1 Rating**.
+- **Open Waiting Room & Flourish-to-Duel (1v1):** Look at another fighter and **Flourish** to send a 1v1 duel challenge (Flourish back to accept, or press `[C]` / **Jeer** to decline). Accepted duels reset both fighters to 100% HP & Stamina and grant protection from outside interference.
 - **Team Fights (BO1 / BO3 / BO5):** Red vs. Blue arena battles supporting up to **24 players or bots** in any split (`12v12`, co-op players vs. bot armies, etc.), complete with locked corner staging, Ready Check (`[R]`), live Kills & Damage leaderboards (`[Tab]`), interactive Spectator Stands, and **Eliminated Teammate Follow-Cam** (`[F]`).
 - **Co-op Horde Mode:** Rally with teammates in the South Corner and survive escalating waves of bandits pouring out of the North Iron Portcullis Gate (playable in online co-op or solo offline).
 - **Guided Combat Tutorial & Offline Practice:** Step-by-step interactive training covering every offensive and defensive mechanic, plus customizable offline bot sparring.
