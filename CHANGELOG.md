@@ -2,6 +2,11 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.6
+- **Responsive Feinting & Feint-Chain Gate:** Restored snappy, immediate feints out of swing windup with short input buffering and a `0.28s` cooldown between chained feints to prevent spam while keeping mix-ups crisp.
+- **Team Fight Spectator & Spawn Room Fix:** Fixed an issue where defeated Team Fight players who moved to the Spectator Stands (`[T]`) could get stuck above the spawn room on the next round or rematch; eliminated teammates now return cleanly to their corner cages with full vitals and loadout on round staging, rematches, and match end.
+- **Launcher Update View:** Streamlined the launcher update prompt with a direct clickable **View Changelog** link instead of inline text clutter.
+
 ## v0.3.5
 - **Perfect Block, Chamber & Feint Rebalance:** Perfect Block and Chamber now fast-charge swings quickly to `80%` stagger range while the final `20%` (`80% -> 100%`) charges at normal speed. Perfect Block grants `1.5s` Super Armor (`80%` damage reduction + stun immunity) and Chamber grants `1.0s` full damage & stun immunity — both persist cleanly through feints within their total duration. Slowed feint transitions by ~18% across all weapons, prevented mid-arc re-feint spam, and eliminated online feint direction snaps.
 - **Kick, Jab & Jump Polish:** Set Kick duration to `1.20s` for clearer counterplay, planted Jab movement (`65%` speed) with centered hip posture so punches never visually lunge or rubber-band online, fixed Katana left-hand wrist orientation during jumps, and damped jump/land head bobble.
