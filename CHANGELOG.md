@@ -2,6 +2,10 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.16
+- **Online Castle Siege Pause & Match-Over Menu Cleanup:** Streamlined the `[Esc]` Pause Menu for online Castle Siege players to show only **Resume Siege**, **Settings & Keybinds**, and **Disconnect** (removing offline/admin Restart, Explore Mode, Team Damage, and Return to Main Arena buttons), and removed Play Again/Restart buttons from the online Match-Over screen.
+- **Empty Siege Server Reset to War Council Queue:** Fixed dedicated Castle Siege servers so that when the last player disconnects, the active match/map is cleanly destroyed and the server automatically re-arms the **War Council Queue** for the next players to join, pick Attackers or Defenders, and Ready Up.
+
 ## v0.3.15
 - **Castle Siege Join Menu & Esc Key Fix:** Fixed an additive scene-load race that caused the left main menu to pop back open when joining Castle Siege, and resolved an `[Esc]` conflict between the main menu and the Siege Pause Menu so `[Esc]` cleanly dismisses whichever menu is open.
 - **Dual Official Server Browser Listings:** Updated server browser entries for **Official Arena #1** (`24 + 1` admin) and **Official Castle Siege #1** (`8 + 1` admin).
