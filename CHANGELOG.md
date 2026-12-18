@@ -2,6 +2,29 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.14
+- **Character Voice Actor Selector & Full Jeer Voice Lines:** Added a **Character Voice** selector in **Settings -> AUDIO** (`RANDOM`, `GEORGE`, `LORD ALISTAIR`, `GRAVEL`, `HARRY`, `JACK`, `CALLUM`) with live voice previews and multiplayer sync; generated dedicated Jeer voice lines for all 6 voice actors so every emote, jeer, and `[C]` taunt stays locked to your chosen voice.
+- **Heavy Axe & Locomotion Polish:** Fixed Heavy Axe Thrust elbow flip, eliminated Heavy Axe walking/standing animation stutter and false road/teammate wall-tuck snaps, smoothed walking foot-lock and ground-seat updates, and frame-locked 3P camera horizontal tracking.
+- **Castle Siege & Arena Visual Upgrades:** Upgraded Castle Siege gates, side sally arches, and courtyard stair masonry; mapped Commander helmet, cape, and tabard visuals to the Arena; synced walking footsteps and refined AI combat spacing & 1:1 Commander/Companion hitboxes.
+- **Tutorial, Camera & Server Browser Fixes:** Fixed Restart Tutorial failing to spawn Sir Roland every other time, restored the tutorial dummy's helmet, set default 3rd-person camera zoom to `3.0m`, and ensured Direct Connect IP/port fields always start blank.
+
+## v0.3.13
+- **Castle Siege FPS Overhaul:** Dramatically reduced scene triangle and shadow overhead via dynamic Great Hall interior culling, cobble floor LOD remapping, point-light shadow elimination, and 64-bot frustum/distance procedural IK & animator LOD.
+- **Siege AI Pathing & Tactics:** Fixed Phase 2/3 courtyard Main Gate funneling, added wide Defender breach crescents (eliminating doorway stacking), lively flag patrols/emotes/forward skirmish screens, coordinated Attacker/Defender gate squads, crowd-safe wall avoidance, and eliminated passive block-staring deadlocks.
+- **UI & Server Polish:** Time-sliced UI skinning, first-join server prewarming, dedicated-server player stats persistence fix, and live Arena + Castle Siege listings in the server browser.
+
+## v0.3.12
+- **Siege Lighting & Performance:** Disabled shadows on chandelier point lights and micro-props/foliage, staggered sally-gate scans, and fixed off-screen helmet plume resets.
+- **Arena Menu Stutter & UI Polish:** Time-sliced medieval UI skinning to eliminate menu open hitches.
+
+## v0.3.11
+- **Held-Swing Sprint Ramp:** Sprinting while holding a swing now ramps smoothly over `1.35s` up to a capped swing max sprint speed (`1.12x`, slower than full neutral sprinting).
+- **Defender Sally-Port Doors & Ragdoll Tuning:** Upgraded defender sally-port doors to slimmed double-leaf medieval doors with damped swing motion and real body/ragdoll collisions; slowed death ragdoll physics by `20%`.
+- **Castle Siege Multiplayer Lifecycle & 8+1 Cap:** Fixed join loop and stuck lobby menu, added clean empty-server Siege teardown, dynamic Bot Commander fill/replacement with balanced alternating 1-per-side joins (up to `4v4` = 8 real players), and a 9th Ghost Admin spectator slot with free-fly God Camera.
+
+## v0.3.10
+- **Castle Siege Mode & Out-of-Combat Regen:** Added 32v32 Castle Siege mode with medieval kingdom environment upgrades, out-of-combat health regeneration (`1%/sec` after `8s` out of combat for Commanders & Companions), Streamer Mode name anonymization, and livelier AI combat emotes & footwork.
+
 ## v0.3.9
 - **Self-Service Team Fight & Co-op Horde Queues (`[T]`):** Players can now queue directly into **Team Fight** or **Co-op Horde** from `[T]` without needing an Admin online, with automatic match countdowns and clean return to the Open Duel Arena after each match.
 - **Swing Charge, Damage & Defense Tuning:** Set minimum swing charge to `40%` (`60%` base damage ramping up to `120%` at `100%` full charge), stagger & Perfect Block / Chamber fast-charge window to `70%`, and multi-target cleave to `90%` across all weapons, with matching HUD charge-bar notches and a streamlined `[K]` Combat Guide.
