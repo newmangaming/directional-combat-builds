@@ -8,15 +8,15 @@
 
 - **[Download Latest Build (Releases)](https://github.com/newmangaming/directional-combat-builds/releases/latest)**
 - **[View Full Changelog](CHANGELOG.md)**
-- **[Watch Gameplay Demo (YouTube)](https://www.youtube.com/watch?v=rjgqWTYiWBE)**
+- **[Watch Gameplay Demo (YouTube)](https://www.youtube.com/watch?v=t99KxqzJW0A)**
 
 ---
 
 ## Gameplay Demo
 
-[![Pride & Glory Gameplay Demo](assets/demo_preview.jpg)](https://www.youtube.com/watch?v=rjgqWTYiWBE)
+[![Pride & Glory Gameplay Demo](assets/demo_preview.jpg)](https://www.youtube.com/watch?v=t99KxqzJW0A)
 
-*[Watch the Pride & Glory gameplay demo on YouTube](https://www.youtube.com/watch?v=rjgqWTYiWBE)*
+*[Watch the Pride & Glory gameplay demo on YouTube](https://www.youtube.com/watch?v=t99KxqzJW0A)*
 
 ---
 
