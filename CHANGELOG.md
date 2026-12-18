@@ -2,6 +2,10 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.15
+- **Castle Siege Join Menu & Esc Key Fix:** Fixed an additive scene-load race that caused the left main menu to pop back open when joining Castle Siege, and resolved an `[Esc]` conflict between the main menu and the Siege Pause Menu so `[Esc]` cleanly dismisses whichever menu is open.
+- **Dual Official Server Browser Listings:** Updated server browser entries for **Official Arena #1** (`24 + 1` admin) and **Official Castle Siege #1** (`8 + 1` admin).
+
 ## v0.3.14
 - **Character Voice Actor Selector & Full Jeer Voice Lines:** Added a **Character Voice** selector in **Settings -> AUDIO** (`RANDOM`, `GEORGE`, `LORD ALISTAIR`, `GRAVEL`, `HARRY`, `JACK`, `CALLUM`) with live voice previews and multiplayer sync; generated dedicated Jeer voice lines for all 6 voice actors so every emote, jeer, and `[C]` taunt stays locked to your chosen voice.
 - **Heavy Axe & Locomotion Polish:** Fixed Heavy Axe Thrust elbow flip, eliminated Heavy Axe walking/standing animation stutter and false road/teammate wall-tuck snaps, smoothed walking foot-lock and ground-seat updates, and frame-locked 3P camera horizontal tracking.
