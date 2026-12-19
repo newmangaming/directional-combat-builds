@@ -2,6 +2,11 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.17
+- **Online Castle Siege 3D Combat & Voice Audio:** Restored full 3D battlefield audio on multiplayer Castle Siege clients — sword swings, heavy grunts, steel block/parry clangs, flesh/heavy hits, death impacts/groans, and throttled ambient war cries/taunts now play spatially around the battle.
+- **Siege Bot Movement & Leg Animation Speed Fix:** Matched Siege AI walking speed to players and Arena AI (applying `WalkGroundDistanceScale` and `0.90x` AI speed scaling) and aligned sprint animation thresholds to eliminate fast-moving bots and sped-up leg animations.
+- **Siege Melee Hit Registration Polish:** Fixed false-positive `siege_melee_rate` drops on legitimate fast swings and combos when the server's authoritative fighter has already started a new swing release.
+
 ## v0.3.16
 - **Online Castle Siege Pause & Match-Over Menu Cleanup:** Streamlined the `[Esc]` Pause Menu for online Castle Siege players to show only **Resume Siege**, **Settings & Keybinds**, and **Disconnect** (removing offline/admin Restart, Explore Mode, Team Damage, and Return to Main Arena buttons), and removed Play Again/Restart buttons from the online Match-Over screen.
 - **Empty Siege Server Reset to War Council Queue:** Fixed dedicated Castle Siege servers so that when the last player disconnects, the active match/map is cleanly destroyed and the server automatically re-arms the **War Council Queue** for the next players to join, pick Attackers or Defenders, and Ready Up.
