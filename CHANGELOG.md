@@ -2,6 +2,10 @@
 
 All notable playtest updates for Pride & Glory (formerly Directional Combat) are tracked here.
 
+## v0.3.18
+- **Castle Siege Audio Cleanup:** Removed fake swing-recovery block clangs, forced light-swing grunts, and the legacy synthesized death-hiss fallback; toned ambient Siege voices to a clean, natural cadence.
+- **Siege Server Performance (75% Lower AI CPU):** Throttled headless dedicated-server 64-bot AI stepping from `120 Hz` to `30 Hz` (matching `1.5×` the `20 Hz` network snapshot rate) to eliminate server CPU saturation and lag spikes, and lowered the melee anti-flood floor so fast combos never drop.
+
 ## v0.3.17
 - **Online Castle Siege 3D Combat & Voice Audio:** Restored full 3D battlefield audio on multiplayer Castle Siege clients — sword swings, heavy grunts, steel block/parry clangs, flesh/heavy hits, death impacts/groans, and throttled ambient war cries/taunts now play spatially around the battle.
 - **Siege Bot Movement & Leg Animation Speed Fix:** Matched Siege AI walking speed to players and Arena AI (applying `WalkGroundDistanceScale` and `0.90x` AI speed scaling) and aligned sprint animation thresholds to eliminate fast-moving bots and sped-up leg animations.
